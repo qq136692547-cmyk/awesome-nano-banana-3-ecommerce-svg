@@ -5,6 +5,7 @@ Production-ready prompts, verified Gemini API unit-economics benchmarks, and liv
 Built for cross-border TikTok Shop operators, Shopify merchants, e-commerce agencies, and automation engineers migrating from static PSD retouching and `$49/mo` photo SaaS subscriptions to deterministic `svg_layering` + Batch API pipelines.
 
 - **TikTok Shop Profit Calculator**: [TikTok Shop Profit & Unit-Economics Calculator (TTCalc.shop)](https://ttcalc.shop/tools/tiktok-profit-calculator/)
+- **Full Commercial Studio Kit ($12 Buyout)**: [Nano Banana 3 E-Commerce & Layered SVG Studio Kit on Gumroad](https://dengli.gumroad.com/l/skudvt) (50-template prompt matrix, full multi-command Node.js ESM CLI, Batch `.jsonl` exporter, offline HTML+SVG audit ledger, and `9/9` automated tests)
 - **TikTok Shop Seller Guides & Tools**: [TTCalc.shop Blog](https://ttcalc.shop/blog/) · [TTCalc.shop Home](https://ttcalc.shop/)
 - **Author Hub**: [qq136692547-cmyk.github.io](https://qq136692547-cmyk.github.io/)
 
@@ -183,7 +184,7 @@ Copy and adapt these prompts directly in Google AI Studio, the Gemini API, or Ba
 
 Need the complete **50-template structured prompt matrix** (`hero-localization`, `scene-decomposition`, `svg-layering`, `multimarket-adaptation`, `compliance-packaging`), full multi-command Node.js ESM CLI (`compile-prompts`, `svg-localize`, `roi`, `batch-jsonl`, `audit-report`, live `generate`), automated `node:test` suite, and offline HTML+SVG audit ledger?
 
-A standalone commercial studio kit is packaged separately outside this free open-source repository. In the meantime, everything in this repo—the MIT-licensed quickstart script, 3 layered `.svg` templates, 4 architecture visuals, 12 free prompts, and the [free TikTok Shop calculators on TTCalc.shop](https://ttcalc.shop/tools/tiktok-profit-calculator/)—is 100% open and ready to run.
+Get the complete standalone kit with zero npm dependencies (`$12` one-time buyout): **[Nano Banana 3 E-Commerce & Layered SVG Studio Kit on Gumroad](https://dengli.gumroad.com/l/skudvt)**. Everything in this repo—the MIT-licensed quickstart script, 3 layered `.svg` templates, 4 architecture visuals, 12 free prompts, and the [free TikTok Shop calculators on TTCalc.shop](https://ttcalc.shop/tools/tiktok-profit-calculator/)—remains 100% open and free to run.
 
 ---
 
