@@ -4,6 +4,7 @@ Production-ready prompts, verified Gemini API unit-economics benchmarks, and liv
 
 Built for cross-border TikTok Shop operators, Shopify merchants, e-commerce agencies, and automation engineers migrating from static PSD retouching and `$49/mo` photo SaaS subscriptions to deterministic `svg_layering` + Batch API pipelines.
 
+- **Interactive Nano Banana 3 Cost Calculator & Guide**: [Nano Banana 3 for TikTok Shop Product Photos & Unit-Economics Calculator (TTCalc.shop)](https://ttcalc.shop/blog/nano-banana-3-tiktok-shop-product-photos-2026/)
 - **TikTok Shop Profit Calculator**: [TikTok Shop Profit & Unit-Economics Calculator (TTCalc.shop)](https://ttcalc.shop/tools/tiktok-profit-calculator/)
 - **Full Commercial Studio Kit ($12 Buyout)**: [Nano Banana 3 E-Commerce & Layered SVG Studio Kit on Gumroad](https://dengli.gumroad.com/l/skudvt) (50-template prompt matrix, full multi-command Node.js ESM CLI, Batch `.jsonl` exporter, offline HTML+SVG audit ledger, and `9/9` automated tests)
 - **TikTok Shop Seller Guides & Tools**: [TTCalc.shop Blog](https://ttcalc.shop/blog/) · [TTCalc.shop Home](https://ttcalc.shop/)
@@ -45,7 +46,7 @@ All figures below use official Gemini API Paid-Tier rates as of December 8, 2026
 | **Photo SaaS Flat Plan** | `$49.00` | `$251.00` | Baseline | `+$0.0837 / unit` |
 | **Freelance Retouching (`$15/SKU`)** | `$300.00` | Baseline | `-$251.00` | `$0.0000 / unit` |
 
-Run your own SKU margin math using the [TikTok Shop Profit Calculator on TTCalc.shop](https://ttcalc.shop/tools/tiktok-profit-calculator/) or locally via Node.js (`examples/nb3-quickstart.mjs`).
+Run your own SKU margin math interactively in the [Nano Banana 3 SKU Cost & Margin Calculator on TTCalc.shop](https://ttcalc.shop/blog/nano-banana-3-tiktok-shop-product-photos-2026/#unit-economics-calc) or locally via Node.js (`examples/nb3-quickstart.mjs`).
 
 ---
 
