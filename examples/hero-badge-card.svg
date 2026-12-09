@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="hero-title hero-subtitle">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F9FA" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0052CC" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="bottle-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0D1117" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <g id="layer-background">
+    <rect x="0" y="0" width="800" height="800" fill="url(#bg-grad)" />
+    <circle cx="650" cy="140" r="180" fill="#DBEAFE" opacity="0.55" />
+    <circle cx="150" cy="690" r="150" fill="#CCFBF1" opacity="0.6" />
+    <rect x="32" y="32" width="736" height="736" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#card-shadow)" />
+  </g>
+
+  <g id="layer-header-bar">
+    <rect x="64" y="64" width="236" height="42" rx="21" fill="#0052CC" />
+    <text id="badge-market" x="182" y="91" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">US TIKTOK SHOP HERO</text>
+    <rect x="528" y="64" width="208" height="42" rx="21" fill="#ECFDF5" stroke="#0F766E" stroke-width="1.5" />
+    <text id="badge-price" x="632" y="91" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" fill="#0F766E">ONLY $24.90 FREE SHIP</text>
+  </g>
+
+  <g id="layer-product-stage">
+    <rect x="64" y="132" width="672" height="392" rx="22" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.5" />
+    <ellipse cx="400" cy="466" rx="145" ry="22" fill="#94A3B8" opacity="0.35" />
+    <rect x="328" y="218" width="144" height="238" rx="24" fill="url(#bottle-grad)" stroke="#475569" stroke-width="2" />
+    <rect x="366" y="168" width="68" height="52" rx="10" fill="#0F766E" />
+    <rect x="352" y="274" width="96" height="126" rx="12" fill="#FFFFFF" />
+    <rect x="364" y="290" width="72" height="6" rx="3" fill="#0052CC" />
+    <text id="label-sku" x="400" y="330" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#0D1117">HYDRA MIST</text>
+    <text id="label-volume" x="400" y="356" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#0F766E">120 ML / 4 OZ</text>
+    <text id="label-grade" x="400" y="382" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">DERMATOLOGIST TESTED</text>
+  </g>
+
+  <g id="layer-typography">
+    <text id="hero-title" x="64" y="576" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" fill="#0D1117">Ultra-Fine Hyaluronic Face Mist</text>
+    <text id="hero-subtitle" x="64" y="614" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="500" fill="#334155">72-hour barrier hydration with zero sticky residue</text>
+  </g>
+
+  <g id="layer-kpi-footer">
+    <rect x="64" y="646" width="212" height="86" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+    <text id="kpi-1-val" x="84" y="684" font-family="JetBrains Mono, monospace" font-size="22" font-weight="800" fill="#0052CC">0.8 MICRON</text>
+    <text id="kpi-1-label" x="84" y="712" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Micro-atomized spray</text>
+
+    <rect x="294" y="646" width="212" height="86" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+    <text id="kpi-2-val" x="314" y="684" font-family="JetBrains Mono, monospace" font-size="22" font-weight="800" fill="#0F766E">5% COMPLEX</text>
+    <text id="kpi-2-label" x="314" y="712" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Triple molecular HA</text>
+
+    <rect x="524" y="646" width="212" height="86" rx="14" fill="url(#accent-grad)" />
+    <text id="cta-primary" x="630" y="685" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">SAVE 25% TODAY</text>
+    <text id="cta-secondary" x="630" y="713" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#E0F2FE">CODE: HYDRA25</text>
+  </g>
+</svg>

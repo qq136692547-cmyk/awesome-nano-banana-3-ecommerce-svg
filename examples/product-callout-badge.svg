@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="callout-heading callout-sub">
+  <defs>
+    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="ribbon-fill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+
+  <g id="layer-background">
+    <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#panel-bg)" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="28" y="28" width="744" height="76" rx="16" fill="url(#ribbon-fill)" />
+  </g>
+
+  <g id="layer-header-copy">
+    <text id="callout-heading" x="52" y="70" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">GaN 65W Travel Charger — 3-Port Spec Callout</text>
+    <text id="callout-sub" x="52" y="92" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#93C5FD">HEX LOCKED PALETTE: #0052CC / #0F766E / #0D1117</text>
+  </g>
+
+  <g id="layer-product-diagram">
+    <rect x="52" y="132" width="290" height="372" rx="20" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+    <rect x="117" y="196" width="160" height="220" rx="22" fill="#0D1117" stroke="#334155" stroke-width="2" />
+    <rect x="148" y="232" width="98" height="20" rx="6" fill="#0052CC" />
+    <rect x="148" y="270" width="98" height="20" rx="6" fill="#0F766E" />
+    <rect x="148" y="308" width="98" height="22" rx="6" fill="#475569" />
+    <text id="device-tag" x="197" y="378" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" fill="#F8FAFC">65W GaN PRO</text>
+    <text id="device-cert" x="197" y="468" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F766E">UL / FCC / CE CERTIFIED</text>
+  </g>
+
+  <g id="layer-spec-badges">
+    <rect x="372" y="132" width="376" height="106" rx="16" fill="#FFFFFF" stroke="#0052CC" stroke-width="2" />
+    <circle cx="416" cy="185" r="24" fill="#DBEAFE" />
+    <text id="spec-1-num" x="416" y="191" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" fill="#0052CC">01</text>
+    <text id="spec-1-title" x="458" y="174" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0D1117">USB-C1 65W PD 3.0</text>
+    <text id="spec-1-desc" x="458" y="204" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155">Charges 14-inch laptops to 50% in 28 mins</text>
+
+    <rect x="372" y="264" width="376" height="106" rx="16" fill="#FFFFFF" stroke="#0F766E" stroke-width="2" />
+    <circle cx="416" cy="317" r="24" fill="#CCFBF1" />
+    <text id="spec-2-num" x="416" y="323" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" fill="#0F766E">02</text>
+    <text id="spec-2-title" x="458" y="306" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0D1117">Foldable US/UK/EU Plugs</text>
+    <text id="spec-2-desc" x="458" y="336" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155">45% smaller than standard brick adapters</text>
+
+    <rect x="372" y="396" width="376" height="108" rx="16" fill="#0052CC" />
+    <text id="spec-3-title" x="400" y="440" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">BUNDLE OFFER: $29.99</text>
+    <text id="spec-3-desc" x="400" y="472" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600" fill="#DBEAFE">Includes 1.5m Braided 100W E-Marker Cable</text>
+  </g>
+</svg>

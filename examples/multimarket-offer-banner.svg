@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="banner-headline banner-subline">
+  <defs>
+    <linearGradient id="banner-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="65%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0052CC" />
+    </linearGradient>
+  </defs>
+
+  <g id="layer-background">
+    <rect x="0" y="0" width="960" height="420" rx="22" fill="url(#banner-bg)" />
+    <rect x="24" y="24" width="912" height="372" rx="16" fill="none" stroke="#334155" stroke-width="1.5" />
+  </g>
+
+  <g id="layer-market-pills">
+    <rect x="48" y="48" width="132" height="36" rx="18" fill="#0F766E" />
+    <text id="market-code" x="114" y="71" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" fill="#FFFFFF">MARKET: US</text>
+
+    <rect x="196" y="48" width="176" height="36" rx="18" fill="#1E293B" stroke="#60A5FA" stroke-width="1.5" />
+    <text id="campaign-tag" x="284" y="71" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#E0F2FE">SPRING FLASH SALE</text>
+  </g>
+
+  <g id="layer-headline">
+    <text id="banner-headline" x="48" y="152" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Localized Checkout Visuals in 1 Click</text>
+    <text id="banner-subline" x="48" y="196" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">Swap market currency, shipping rules, and HEX brand tokens without re-rendering</text>
+  </g>
+
+  <g id="layer-offer-cards">
+    <rect x="48" y="236" width="272" height="132" rx="14" fill="#F8FAFC" />
+    <text id="card-1-region" x="72" y="274" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" fill="#0052CC">US TIKTOK SHOP</text>
+    <text id="card-1-price" x="72" y="316" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0D1117">$19.90 USD</text>
+    <text id="card-1-ship" x="72" y="346" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">2-Day Local US Warehouse</text>
+
+    <rect x="344" y="236" width="272" height="132" rx="14" fill="#F8FAFC" />
+    <text id="card-2-region" x="368" y="274" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" fill="#0F766E">UK TIKTOK SHOP</text>
+    <text id="card-2-price" x="368" y="316" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0D1117">GBP 15.99</text>
+    <text id="card-2-ship" x="368" y="346" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">VAT Included + Royal Mail</text>
+
+    <rect x="640" y="236" width="272" height="132" rx="14" fill="#0F766E" />
+    <text id="card-3-region" x="664" y="274" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800" fill="#CCFBF1">SEA FLASH DEAL</text>
+    <text id="card-3-price" x="664" y="316" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">SGD 24.90</text>
+    <text id="card-3-ship" x="664" y="346" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#ECFDF5">Same-Day Dispatch Guarantee</text>
+  </g>
+</svg>
