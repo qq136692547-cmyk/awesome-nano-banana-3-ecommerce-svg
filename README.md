@@ -4,8 +4,8 @@ Production-ready prompts, verified Gemini API unit-economics benchmarks, and liv
 
 Built for cross-border TikTok Shop operators, Shopify merchants, e-commerce agencies, and automation engineers migrating from static PSD retouching and `$49/mo` photo SaaS subscriptions to deterministic `svg_layering` + Batch API pipelines.
 
-- **Interactive Cost Calculator & Full Breakdown**: [Nano Banana 3 TikTok Shop Photo Cost Guide 2026 (TTCalc.shop)](https://ttcalc.shop/blog/nano-banana-3-tiktok-shop-product-photos-2026/)
-- **TikTok Shop Margin & Batch Tools**: [TTCalc.shop](https://ttcalc.shop/)
+- **TikTok Shop Profit Calculator**: [TikTok Shop Profit & Unit-Economics Calculator (TTCalc.shop)](https://ttcalc.shop/tools/tiktok-profit-calculator/)
+- **TikTok Shop Seller Guides & Tools**: [TTCalc.shop Blog](https://ttcalc.shop/blog/) · [TTCalc.shop Home](https://ttcalc.shop/)
 - **Author Hub**: [qq136692547-cmyk.github.io](https://qq136692547-cmyk.github.io/)
 
 ---
@@ -44,7 +44,7 @@ All figures below use official Gemini API Paid-Tier rates as of December 8, 2026
 | **Photo SaaS Flat Plan** | `$49.00` | `$251.00` | Baseline | `+$0.0837 / unit` |
 | **Freelance Retouching (`$15/SKU`)** | `$300.00` | Baseline | `-$251.00` | `$0.0000 / unit` |
 
-Run your own SKU counts with the [live interactive calculator on TTCalc.shop](https://ttcalc.shop/blog/nano-banana-3-tiktok-shop-product-photos-2026/) or locally via Node.js (`examples/nb3-quickstart.mjs`).
+Run your own SKU margin math using the [TikTok Shop Profit Calculator on TTCalc.shop](https://ttcalc.shop/tools/tiktok-profit-calculator/) or locally via Node.js (`examples/nb3-quickstart.mjs`).
 
 ---
 
@@ -183,7 +183,7 @@ Copy and adapt these prompts directly in Google AI Studio, the Gemini API, or Ba
 
 Need the complete **50-template structured prompt matrix** (`hero-localization`, `scene-decomposition`, `svg-layering`, `multimarket-adaptation`, `compliance-packaging`), full multi-command Node.js ESM CLI (`compile-prompts`, `svg-localize`, `roi`, `batch-jsonl`, `audit-report`, live `generate`), automated `node:test` suite, and offline HTML+SVG audit ledger?
 
-A standalone commercial studio kit is packaged separately outside this free open-source repository. In the meantime, everything in this repo—the MIT-licensed quickstart script, 3 layered `.svg` templates, 4 architecture visuals, 12 free prompts, and the [free interactive calculator on TTCalc.shop](https://ttcalc.shop/blog/nano-banana-3-tiktok-shop-product-photos-2026/)—is 100% open and ready to run.
+A standalone commercial studio kit is packaged separately outside this free open-source repository. In the meantime, everything in this repo—the MIT-licensed quickstart script, 3 layered `.svg` templates, 4 architecture visuals, 12 free prompts, and the [free TikTok Shop calculators on TTCalc.shop](https://ttcalc.shop/tools/tiktok-profit-calculator/)—is 100% open and ready to run.
 
 ---
 
